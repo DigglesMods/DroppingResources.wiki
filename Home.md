@@ -1,5 +1,5 @@
 # DroppingResources
-##Deutsch
+## Deutsch
 Mit dieser Mod kann man die Drop-Chance beim Graben einstellen und das Rohstoff-Dropping abhängig von der Zivilisationsstufe einstellen.
 
 ### CIV_DROPS
@@ -13,7 +13,7 @@ Gibt die Drop-Chance beim Graben in Prozent an.
 * Standard-Spiel-Wert: 4 (entspricht 4%)
 * Wertebereich: 1-100
 
-##English
+## English
 Change dropping chance and let resources drop in dependence to your civilization level.
 
 ### CIV_DROPS
